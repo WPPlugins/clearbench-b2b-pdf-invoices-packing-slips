@@ -1,0 +1,6 @@
+.wc-action-button-clearbench-invoice::after,
+.wc-action-button-clearbench-packing::after {
+  font-family: dashicons !important;
+}
+a.wc-action-button-clearbench-invoice::after { content: "\f497" !important; }
+a.wc-action-button-clearbench-packing::after { content: "\f480" !important; }
